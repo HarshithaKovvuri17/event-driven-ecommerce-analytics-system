@@ -332,9 +332,9 @@ KAFKA_STREAMS_APP_ID=ecommerce-analytics
 
 This project demonstrates:
 
-✔ CQRS architecture
-✔ Kafka-based event processing
-✔ Real-time analytics system
-✔ Production-ready backend design
+- ✔ CQRS architecture
+- ✔ Kafka-based event processing
+- ✔ Real-time analytics system
+- ✔ Production-ready backend design
 
 ---
